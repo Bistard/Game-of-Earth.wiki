@@ -19,3 +19,15 @@ Welcome to the Game-of-Earth wiki!
     ├─styles    # css文件
     └─world     # 游戏源代码
 ```
+
+* [ ] browser渲染
+  * [ ] StartInterface
+  * [ ] GameInterface
+    * [ ] toolList
+       * [ ] lots of button
+* [ ] core
+  * [ ] Entity
+    * [ ] Human
+  * [ ] world
+    * [ ] timeline
+    
