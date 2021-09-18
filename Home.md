@@ -20,14 +20,23 @@ Welcome to the Game-of-Earth wiki!
     └─world     # 游戏源代码
 ```
 
-* [ ] browser渲染
+* browser渲染
   * [ ] StartInterface
   * [ ] GameInterface
     * [ ] toolList
-       * [ ] lots of button
-* [ ] core
-  * [ ] Entity
-    * [ ] Human
-  * [ ] world
+       * [ ] lots of button for user to create 'Entity'
+    * [ ] time elapse (1x, 2x, 3x)
+* core
+  * Entity
+    * LivingType
+      * [ ] Human
+      * [ ] Rabbit
+      * [ ] Wolf
+      * [ ] Bear
+    * StaticType
+      * [ ] Grass
+      * [ ] Cloud
+      * [ ] Wood
+  * [ ] world (maintain and manipulate all the data of entities)
     * [ ] timeline
     
