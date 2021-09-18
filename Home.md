@@ -37,6 +37,12 @@ Welcome to the Game-of-Earth wiki!
       * [ ] Grass
       * [ ] Cloud
       * [ ] Wood
+  * Inheritance
+    * [ ] Entity类 (base类)
+    * [ ] Moveable类 && NonMoveable类
+    * [ ] Reproduce类
+    * [ ] Animal类
+    * [ ] static类
   * [ ] world (maintain and manipulate all the data of entities)
     * [ ] timeline
     
