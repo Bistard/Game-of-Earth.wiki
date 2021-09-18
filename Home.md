@@ -26,10 +26,11 @@ Welcome to the Game-of-Earth wiki!
     * [ ] toolList
        * [ ] lots of button for user to create 'Entity'
     * [ ] time elapse (1x, 2x, 3x)
+  * [ ] line icons for entities
 * core
   * Entity
     * LivingType
-      * [ ] Human
+      * [x] Human
       * [ ] Rabbit
       * [ ] Wolf
       * [ ] Bear
@@ -38,11 +39,10 @@ Welcome to the Game-of-Earth wiki!
       * [ ] Cloud
       * [ ] Wood
   * Inheritance
-    * [ ] Entity类 (base类)
-    * [ ] Moveable类 && NonMoveable类
+    * [x] Entity类 (base类)
     * [ ] Reproduce类
-    * [ ] Animal类
-    * [ ] static类
-  * [ ] world (maintain and manipulate all the data of entities)
+    * [x] LivingEntity类
+    * [x] staticEntity类
+  * [x] world (maintain and manipulate all the data of entities)
     * [ ] timeline
     
